@@ -2,7 +2,7 @@
 
 Plans, scripts and registration records of the analyses made in December 2026. They are provided for provenance and
 run only against the controlled study archive (saved states, frozen policies, licensed inputs and private seeds).
-No results are included here.
+Aggregate results are in `data/aggregate_results/later_analyses_tables/`.
 
 | Folder | Content | Status |
 |---|---|---|

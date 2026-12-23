@@ -17,8 +17,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 7280,
-   "sha256": "8a13969d78e50225463d5b41e9c895b72c92cb3b9ca200e9b5fd8484af9f089f"
+   "bytes": 7400,
+   "sha256": "ee055d03e74766e17d4962059846c79477b233b1696daaa1c698e95ab176a3dd"
   },
   {
    "path": "configs/animal_profile.yaml",
@@ -259,6 +259,161 @@
    "path": "data/aggregate_results/derived_tables/R7_variable_path.csv",
    "bytes": 9689,
    "sha256": "665b6dbb94086c5fdddb85f59086402c19f44833bc8e01b52a8040eb385f9122"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/README.md",
+   "bytes": 8995,
+   "sha256": "a4b5cbe2b04fe1f9ddc7603297108b0a9d4a011e3eeca71e582020aa320670a7"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_10_exploratory_Tshort_summary.csv",
+   "bytes": 18413,
+   "sha256": "f4248f984a111110b54a8db87b691399a30048fbd0683ec12d93d76241157662"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_11_exploratory_Tshort_by_farm.csv",
+   "bytes": 70301,
+   "sha256": "f022ddf0a84c26717c2161e02ba6ca2b7b4082e4cf0b8b7a216eaf4890b436d0"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_12_selected_rations_by_farm.csv",
+   "bytes": 59750,
+   "sha256": "1ed0d748ffb6b0df09f15387ae261482e80fce7db3e1cfd50e2b49298de1a2e9"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_13_influence_of_farm3.csv",
+   "bytes": 1740,
+   "sha256": "b798b59945a2ff1aae83cb57169b5216e93591f574b2a08bca39bfeb29a9e4cb"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_1_farm_dm_context.csv",
+   "bytes": 552,
+   "sha256": "19bd531ec437a7a17dc202caee56dd1b901a825f05a2c6ce45da822e2d3bd2ab"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_2_failure_cost_summary.csv",
+   "bytes": 33854,
+   "sha256": "a90a3bdaa238cde5ed0ac224be21b7ff86905880f52c1fa4357536d6b84f5b7c"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_3_farm_failure.csv",
+   "bytes": 265732,
+   "sha256": "549ffcff6e99cfc949212721d83d9c164d009998f701ad1ca80d99ec312a55f3"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_4_farm_failure_first1000.csv",
+   "bytes": 30543,
+   "sha256": "d1b21b0863f9ef1f719bd3e080daaeec60f88e301d41a8647581591b5f75b478"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_5_constraint_shortage_allfarms.csv",
+   "bytes": 359324,
+   "sha256": "5ca320762ea0ff282146ada4e05e7b1fb1bf66589a74f221562f7daf0d89b7f0"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_6_constraint_shortage_by_farm.csv",
+   "bytes": 2972266,
+   "sha256": "c2603e9326198b36450efb2d83ecd7c98b3fa7684252c17c72ff96573095e166"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_7_ratio_classes_all_rules.csv",
+   "bytes": 7515,
+   "sha256": "2caee0f52626c31903adce4c169abe451a29e6d3459ad6f0a0d5ef20c1a2e05a"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_8_decomposition_by_farm.csv",
+   "bytes": 40265,
+   "sha256": "d5df19af51ae62705bb3bacfad4fab1ef6afab7669bde0d70e2d7b6c47e008cb"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S39_9_mineral_arms_by_farm.csv",
+   "bytes": 4431,
+   "sha256": "2b6bc28bd5df983307b8a5b47c3262e0afe277171acc793b88837c9b6497a8a7"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S40_1_refusal_failure_by_rule.csv",
+   "bytes": 72741,
+   "sha256": "638c0afacf66380b2d5f4bdac7a42b4214df19e874e456c851769086f30479e9"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S40_2_paired_differences.csv",
+   "bytes": 26608,
+   "sha256": "8df93be08a2503cee779a32bc64e25885696543626fdc7772889ef8656db91d8"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S40_3_comparison_readings.csv",
+   "bytes": 8780,
+   "sha256": "1d92198498c7ba52d6c7fa4bc9c3dbe9ec609435b89750503b17992ce063cca0"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S40_4_informed_rules_and_pool_floor.csv",
+   "bytes": 27078,
+   "sha256": "76772d357a47293abde166d719e8b4635676a25bdce28e0e5344d055704a2895"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S40_5_informed_rule_readings.csv",
+   "bytes": 4197,
+   "sha256": "cc679a4b648ecca33939b1afed1d16449858b53a50980c43489e3cf4df962f41"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S41_1_mp_supply_and_failure.csv",
+   "bytes": 195725,
+   "sha256": "1f2a4033250a712b9f5b4f28b2241eeefba3d514a81b71832baa626e60ba1a67"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S41_2_paired_differences_original.csv",
+   "bytes": 120433,
+   "sha256": "97fdfd6153541de5ce18af57a7b90741c3eae9cb197e2e63c2a25d25a05cd69c"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S41_3_readings_original.csv",
+   "bytes": 40546,
+   "sha256": "585d7dce2173a3c8cebbcfb2198b84c772a208d1c5ccd5f21de9f9bca48e802a"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S41_4_pool_floors.csv",
+   "bytes": 232,
+   "sha256": "91f9be2f402ebdd0e457d50b1a751bfa92a9e9dce804fc5ea0774100a5ea9931"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S41_5_informed_rules.csv",
+   "bytes": 21591,
+   "sha256": "487f08349bf2c08d01cedb8b78a868d3ebf92fb335760830527e5aa255771e4c"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S41_6_paired_differences_informed.csv",
+   "bytes": 11552,
+   "sha256": "ea20fd2b109cf4c621e36ce5c80471ccec6354d38e01bc9ceb11d8f7598ed75f"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S41_7_readings_informed.csv",
+   "bytes": 3907,
+   "sha256": "01a6e072e876775b828da7b19243b1f52ac711bc9ab5116d36b0961acc80857b"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S42_1_failure_rates.csv",
+   "bytes": 21777,
+   "sha256": "2c4fcd64b3ce58e63fa7583f76397b88b8b35a06929be69a94e710e52118d977"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S42_2_paired_differences.csv",
+   "bytes": 11019,
+   "sha256": "2cb1c17cac47729213dcc0aa8e4ed55fe1e340c721bed0abe1cabc7ad1955a9b"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S43_1_failure_and_cost.csv",
+   "bytes": 60336,
+   "sha256": "2b330e86633ca879b086192fc13d4d30ec135d0b145cd61df6681c23094a6578"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S43_2_paired_differences.csv",
+   "bytes": 53854,
+   "sha256": "6481df7546819832e44d3d7674ae2fbf8ba164b53105427e71aa228fa5edad8a"
+  },
+  {
+   "path": "data/aggregate_results/later_analyses_tables/S43_3_by_farm.csv",
+   "bytes": 91433,
+   "sha256": "36a207702e8f73b66e1bc27c3a6a7637c3ef72e467f7f75dc51f34de7abd2049"
   },
   {
    "path": "data/aggregate_results/released_rations_and_requirements/attribution_cost_ratios_README.md",
@@ -957,8 +1112,8 @@
   },
   {
    "path": "extensions/later_analyses/README.md",
-   "bytes": 2153,
-   "sha256": "c8516a1f10a649c921a972d60dd9a4d4533e1a65ab45153f9abc9b42fe6bd0d7"
+   "bytes": 2197,
+   "sha256": "333ecf71e724ff6715db666ac465515d59fb6def61f130bcb00e688bac27505b"
   },
   {
    "path": "extensions/later_analyses/external_replay_20261220/FREEZE_RECORD.json",
@@ -2186,5 +2341,5 @@
    "sha256": "6cf2f007ab3ccdf2126c6df3f5677734ddf3013a8e41566e72b8a511e83cdcf3"
   }
  ],
- "n_files": 437
+ "n_files": 468
 }

@@ -38,6 +38,7 @@ data/aggregate_results/      the aggregate tables behind every number in the art
    derived_tables/           shortage, denominator and coefficient-sensitivity tables (R7_*)
    released_rations_and_requirements/  fixed-rule rations, derived requirement amounts, identifiability check
    resolve_lp_control/       results of the observed-composition LP re-solve control
+   later_analyses_tables/    Supplementary Data S39-S43: replay with measured dry matter and later exploratory analyses
 data/synthetic_test_only/    invented data for the software demo
 docs/                        reference problem, uncertainty layers, decision timing and units, engine API
 extensions/                  analysis, figures, readback and saved-state scripts of the later protocols
