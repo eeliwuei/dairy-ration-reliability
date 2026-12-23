@@ -1,0 +1,9 @@
+{
+  "registered_at": "2026-12-23T00:34:42.547864+09:00",
+  "status": "exploratory",
+  "sha256": {
+    "PROTOCOL_aware.md": "678fc87b887c3e66bdb9ffcbc890b5b626f61647d8f95e1c0008beb35efc35a5",
+    "aware.py": "890d4dc80e917e7fab6febe8eac32a0840e8273a00ef3259fdb9c3833934357c",
+    "run_aware.py": "9f755289e7e6d096272e14e0b4fa8db5a16dd024db94eeb18fef004d452cad80"
+  }
+}

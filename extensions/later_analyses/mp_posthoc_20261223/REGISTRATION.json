@@ -1,0 +1,12 @@
+{
+ "registered_at": "2026-12-23T01:58:12.821794+09:00",
+ "status": "exploratory",
+ "sha256": {
+  "PROTOCOL_mp.md": "3cd81499cacf238cc6e4e6b551db0dd70cd480001a9c8846f45b905ab116d292",
+  "mp.py": "3b9a3abf6107160faf05aa87ce47f2e8bbe4d954fc7b97cd7e12119021f267ae",
+  "run_mp.py": "da9ba6ddb342e08138d51e5f08d57e7ebf9056ae6a0e540ca2435001f91e0a23",
+  "analyze_mp.py": "e550012acd045ff06445a66a5ca9867dfaf3e353b4ea6d26d9512f014ed674df",
+  "restricted_feed_inputs.json": "0c6b2d3536feb06118bdf7356ca089b7ed3be5a4108006e84beec5acc7aebfdb",
+  "animal_constants.json": "b952c731101ef8b05fe61881ec240f0e774de85f556fe4894053f5a923d8f90b"
+ }
+}

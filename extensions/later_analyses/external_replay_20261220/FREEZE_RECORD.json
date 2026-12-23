@@ -1,0 +1,79 @@
+{
+  "protocol_path": "<study_archive>/external_replay_20261220/protocol/PROTOCOL_external_replay_v1.0.md",
+  "protocol_sha256": "c6a4c1724f7cdf43a70be4c319ee7ac1357edd7e6e8d5eca9ed7de3ef4da6519",
+  "changelog_path": "<study_archive>/external_replay_20261220/protocol/CHANGELOG.md",
+  "changelog_sha256": "e8d132884d12f0f6f19032fa4f0f420662e2ac12152775c1d7cf1ac0584fcc14",
+  "manifest_sha256": "81afe38ec4c7914e2fd90783812d1e6cda32517de252dbe191f59c78a6eaee99",
+  "driver_sha256": {
+    "replay_common.py": "8b73ef5cd6496c03172618ce94c3630edfdbc6af263e40a8457afc7704b2d2ac",
+    "check_deterministic.py": "a0d8fc569f9615a2ef54bf471cb707463cf6fad1bf2697482be5bd7caf3e24c4",
+    "dryrun.py": "5c6e7a48459c44076a06e5b245f93479b453ba7ebfbe6b50d251b90b01e93fb6",
+    "check_cross.py": "9f3151bcc76f6611bbcd12061f19cee807dba1c9cdb91ed1c27f650fc90a869f",
+    "check_reader.py": "cea35ba802a35f56eb4c7f87ff018e6dfd5d6b9d8c10862f11ec77fa98b6d60e",
+    "run_formal.py": "9a2d7422934b041c3e3a45a1bd9fe3db652b4ee622b013d5cfaa905c8dbed435",
+    "analyze.py": "635f47862286fc8f59d69059b357cacf0e7bccf2b33b4dadb99a3a1046907c38",
+    "test_analyze.py": "d1d62469f542024c9f31e7cac087f9c6fba7e5729b3921f3822e69aaedb61430",
+    "freeze.py": "c7d38e6387c2cb8615d2746707248a45913df167d471d3df65350a81f075eb3b"
+  },
+  "checks": {
+    "deterministic": {
+      "passed": true,
+      "files": {
+        "checks/final/deterministic/dev_case_v3a__SD-H0__C0__trainr0.json": "876e7ba12b7e939cc8368f6d8537cf1b5a82081942d79299f75cd804b88e65b1",
+        "checks/final/deterministic/dev_case_v3a__SD-H0__C0__trainr1.json": "2626053fc08c06412b15b6c5e238424d307776e7297ec56888e7cdd7374d7562",
+        "checks/final/deterministic/dev_case_v3a__SD-H0__C0__trainr2.json": "66d5ad5ef91c872459117dd381d9b6afff530b3bfa06bfd1d06af8c9c849d45a",
+        "checks/final/deterministic/dev_case_v3c__SD-H0__C0__trainr0.json": "17dd3c5bb22075b40adfee692676e13b744389371bdcfd63d1cff7ffde74f806",
+        "checks/final/deterministic/dev_case_v3c__SD-H0__C0__trainr1.json": "2fb3625d1c4af6893e3dffd18d2b3504be016e4abd06e54c7d602d02640a670a",
+        "checks/final/deterministic/dev_case_v3c__SD-H0__C0__trainr2.json": "61f69f08cc980422d3eb1af784578d6ae51caa0b79efd547ca32600510783149"
+      }
+    },
+    "statistical": {
+      "passed": true,
+      "files": {
+        "checks/final/stat/stat_independent_dev_case_v3a__SD-H0__C0__trainr0_attempt2.json": "e7a4dea6861e58f6de0e39cb31f36e6e9cfd03ed8b4d418ff05bc940fe84793c",
+        "checks/final/stat/stat_independent_dev_case_v3a__SD-H0__C0__trainr1_attempt2.json": "45f678963be19096cb536f047c4e655994b1b3fc35299f306870a92be4338fa1",
+        "checks/final/stat/stat_independent_dev_case_v3a__SD-H0__C0__trainr2_attempt2.json": "2ddd555c539608d14ecad04b83a6cc098cd35ca3f1c8831b3b9a4aeae931fb78",
+        "checks/final/stat/stat_independent_dev_case_v3c__SD-H0__C0__trainr0_attempt2.json": "02295e674367bcd812d8c7d46ed1585559285d4b99fd0941602dbc3ab15253c8",
+        "checks/final/stat/stat_independent_dev_case_v3c__SD-H0__C0__trainr1_attempt2.json": "bd22a82529c50a343ea2e568b2b57065811226cf0b08343c46cc86e707c17d58",
+        "checks/final/stat/stat_independent_dev_case_v3c__SD-H0__C0__trainr2_attempt2.json": "4b44c30b694955c57df744f3057fba111386bc01dd31c95c49cf05597eb06bdd",
+        "checks/dryrun/stat_independent_dev_case_v3a__SD-H0__C0__trainr0_attempt2.json": "5855ea7138d3bedf53846dc0e10f9a745b347545f5353e6466913280df27f985",
+        "checks/dryrun/stat_independent_dev_case_v3a__SD-H0__C0__trainr1_attempt2.json": "247d6fd298960b58171ac970303bd9e86936f3cdf729bf7e742297f024721a31",
+        "checks/dryrun/stat_independent_dev_case_v3a__SD-H0__C0__trainr2_attempt2.json": "78f7940527be80bac80be04f267640f9a73a3e96b6ad5798a641c55cb37d29a3",
+        "checks/dryrun/stat_independent_dev_case_v3c__SD-H0__C0__trainr0_attempt2.json": "d3b6ef8e91b555df4801eab74c3bb09f2d2cb08eafae4b249c2dc0864f823e6c",
+        "checks/dryrun/stat_independent_dev_case_v3c__SD-H0__C0__trainr1_attempt2.json": "77daa42755fc8b5fb0adadfb54e0b6e23b44b3f25701c8fa2262925784c88f9f",
+        "checks/dryrun/stat_independent_dev_case_v3c__SD-H0__C0__trainr2_attempt2.json": "25a0e047d9aa60e5a7f2b8116e393acb576d8ce17d83538bd93fc5eaede7012a"
+      }
+    },
+    "cross_path": {
+      "passed": true,
+      "files": {
+        "checks/final/cross/cross_attempt101.json": "bb099d3ce5e0040a0815c14658d1c34534c4c6b8758f024d8b8c588149452638"
+      }
+    },
+    "zero_sd": {
+      "passed": true,
+      "files": {
+        "checks/final/dryrun/zero_sd_attempt1.json": "a387958f86b21147f596dd77f556613d87e52cbeef253df5269a2355498f8a55"
+      }
+    },
+    "reader": {
+      "passed": true,
+      "files": {
+        "checks/final/reader/reader_validation.json": "cc3fccd7349f1838a9c1399d389191602d774f38549a61e0036c26d6c2e4bb3b"
+      }
+    },
+    "analysis_branches": {
+      "passed": true,
+      "files": {
+        "checks/final/test_analyze/test_analyze.json": "e4e2dd727667eb43fa6a451c1ff501bf39f1e063dbefd8ee5d83524c0659cfc3"
+      }
+    }
+  },
+  "formal_roots_path": "<study_archive>/external_replay_20261220/formal_roots_private.json",
+  "formal_roots_sha256": "13635dc8829de3b2c494f457bf3072fed3871e27cffb29ffb62940728de4a74c",
+  "roots_excluded": 304,
+  "tables_canonical_sha256": "bdd5d4f64d75b83e15ae14c0864fd8783361b44e382e0517ff3daac297663267",
+  "K_main": 10000,
+  "K_rest": 1000,
+  "frozen_utc": "2026-12-21T06:12:57.784152+00:00"
+}

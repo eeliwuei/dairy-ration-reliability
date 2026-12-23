@@ -1,0 +1,8 @@
+{
+  "registered_at": "2026-12-23T00:22:29.629862+09:00",
+  "status": "exploratory",
+  "sha256": {
+    "PROTOCOL_intake.md": "290ee71917fce465b689e8ca47c1302fa843b6da2c1726f98f538a039e46c8e8",
+    "run_intake.py": "4e7becf4d6d597f442e5476b601cb2209bd92e7cd6b212a872335d9268aae65b"
+  }
+}

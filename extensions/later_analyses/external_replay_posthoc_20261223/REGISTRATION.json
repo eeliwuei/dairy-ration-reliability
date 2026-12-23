@@ -1,0 +1,8 @@
+{
+  "registered_at": "2026-12-23T00:02:21.117059+09:00",
+  "status": "post-freeze exploratory",
+  "sha256": {
+    "ADDENDUM_scale_only.md": "a12cf9bf1ab4b64b8a7427e25d98245515af963527dc7096bd0b4198b3cb8884",
+    "run_scale_only.py": "c7ac8f3b8cefca55fd1e21037a9076bff9f1ed3a34871174488e5fea2d35ee3f"
+  }
+}

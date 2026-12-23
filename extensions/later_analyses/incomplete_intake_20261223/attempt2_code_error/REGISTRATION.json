@@ -1,0 +1,19 @@
+{
+  "registered_at": "2026-12-23T00:23:53.867144+09:00",
+  "status": "exploratory",
+  "sha256": {
+    "PROTOCOL_intake.md": "290ee71917fce465b689e8ca47c1302fa843b6da2c1726f98f538a039e46c8e8",
+    "run_intake.py": "89f19c63ee787a603f24a2b29d3ca201180844bdf6a0a41aadbc79e2d2479671"
+  },
+  "amendment": {
+    "previous": {
+      "registered_at": "2026-12-23T00:22:29.629862+09:00",
+      "status": "exploratory",
+      "sha256": {
+        "PROTOCOL_intake.md": "290ee71917fce465b689e8ca47c1302fa843b6da2c1726f98f538a039e46c8e8",
+        "run_intake.py": "4e7becf4d6d597f442e5476b601cb2209bd92e7cd6b212a872335d9268aae65b"
+      }
+    },
+    "reason": "Attempt 1 stopped at the BASE gate before any scenario was scored. Skipping (ration, state) pairs already scored for another rule changed batch grouping and margins by about 1e-14; failure and row flags were identical, and whole-batch scoring was bit-exact. BASE is now scored without skipping, so the exact gate is kept. Scenarios, seeds, rules and readings are unchanged."
+  }
+}

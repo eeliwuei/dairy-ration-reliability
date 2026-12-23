@@ -1,0 +1,16 @@
+{
+  "protocol": "external_replay",
+  "protocol_version": "v1.0",
+  "driver_files": [
+    "replay_common.py",
+    "check_deterministic.py",
+    "dryrun.py",
+    "check_cross.py",
+    "check_reader.py",
+    "run_formal.py",
+    "analyze.py",
+    "test_analyze.py",
+    "freeze.py"
+  ],
+  "note": "Metadata only. Hashes of the listed files are registered in FREEZE_RECORD.json; this manifest is registered separately so that editing metadata never changes a registered code file."
+}

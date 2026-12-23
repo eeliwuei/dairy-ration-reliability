@@ -1,0 +1,9 @@
+{
+ "registered_at": "2026-12-23T20:00:20.820696+09:00",
+ "status": "exploratory, registered before running",
+ "sha256": {
+  "PROTOCOL_loadcorr.md": "c776bbdb0825e4fb3bcd078979de504aa78b29158450f7bcc0a89d256003990d",
+  "run_loadcorr.py": "76afa56dbcdf00a08f684d6de9555061f7f96466deec55ace7923ff300e22a61",
+  "analyze_loadcorr.py": "b03325568755514491aedfe4b95315abbf84a139d2610b3b2e547951b1ba5a58"
+ }
+}

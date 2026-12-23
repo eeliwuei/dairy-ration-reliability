@@ -1,0 +1,9 @@
+{
+ "registered_at": "2026-12-23T20:01:09.985470+09:00",
+ "status": "exploratory, amendment 1, registered before any arm was computed",
+ "sha256": {
+  "PROTOCOL_loadcorr.md": "18ae06c97fd3ca212175a343abd112f8038afc933462f8e7d9251103b3724ec0",
+  "run_loadcorr.py": "20c7af0b62d434c74e0f779a8efb18a1bf8b499d64255c299b2114b160f974f1",
+  "analyze_loadcorr.py": "b03325568755514491aedfe4b95315abbf84a139d2610b3b2e547951b1ba5a58"
+ }
+}

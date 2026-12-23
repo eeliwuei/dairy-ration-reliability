@@ -1,0 +1,7 @@
+{
+ "registered": "2026-12-23",
+ "sha256": {
+  "PROTOCOL_referee.md": "2c0aa9869467bb860fd9dcc785798fb27f2a90cf68205730a67594d4647cee92",
+  "run_referee.py": "def1361481cd8e2bd4933df987a1510781ee5a5beda5e1d9dd2f7477fddd7d39"
+ }
+}
