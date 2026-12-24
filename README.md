@@ -20,7 +20,7 @@ not contain the replay or the later analyses.
 | Every reported confidence bound and target decision, rebuilt from the stored counts | `extensions/analysis/recompute_bounds_from_aggregates.py` | no |
 | Main-text Figs. 1–3 and the supplementary figure of failure against shortage (`Fig4_failure_vs_shortage`), drawn from the aggregate tables | `extensions/figures/make_main_figures.py` | no |
 | Main-text Fig. 4 (pool size and feed cost), drawn from Table S42.1 | `extensions/figures/make_pool_size_cost_figure.py` | no |
-| Exact-tail and algebra checks on the research-extension tables | `extensions/analysis/check_exact_and_algebra.py` | no |
+| Exact-tail and algebra checks on the research-extension tables | `extensions/analysis/check_exact_and_algebra.py --data data/aggregate_results/supplementary_tables/research_extensions` | no |
 | Formulation and evaluation engine (data model, uncertainty factory, optimisation, evaluator, run records) with unit, numerical and integration tests and a synthetic demo | `src/ration_reliability/`, `tests/`, `scripts/run_synthetic_demo.py` | no |
 | Specification of the reference problem, constraint table and uncertainty layers | `configs/`, `docs/` | values withheld (see *Data policy*) |
 | Readback scripts that produced the aggregate tables from the saved test cells of the later protocols | `extensions/readback_from_saved_cells/` | yes (the controlled study archive) |
