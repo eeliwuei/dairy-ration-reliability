@@ -7,8 +7,8 @@
   },
   {
    "path": "CITATION.cff",
-   "bytes": 1013,
-   "sha256": "349b27fa3791cb478962707b33ef3c98e8c08c35bc2cc91c6a93bf3f737b7706"
+   "bytes": 967,
+   "sha256": "975bbd1142b639eed2ea73a1964aeea7cb64dd2e8578e94c235a4c22f919fc26"
   },
   {
    "path": "LICENSE",
@@ -17,8 +17,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 7400,
-   "sha256": "ee055d03e74766e17d4962059846c79477b233b1696daaa1c698e95ab176a3dd"
+   "bytes": 8039,
+   "sha256": "608e263c51973cd742b63b749376f3720c962368130d33b0336a72b16048155b"
   },
   {
    "path": "configs/animal_profile.yaml",
@@ -1106,6 +1106,11 @@
    "sha256": "48b7e07c44b39ec941b2e07c0ac43743bc478f107dec56d15120227df226311c"
   },
   {
+   "path": "extensions/figures/make_pool_size_cost_figure.py",
+   "bytes": 2130,
+   "sha256": "bf9913d78fdc8cae2a2f7b7273ea2df11496d255c3c136a13e2a7456768fdddc"
+  },
+  {
    "path": "extensions/later_analyses/ORIGINAL_SHA256.csv",
    "bytes": 12442,
    "sha256": "b5707f685521ac5541e16b3910edda2d0e4c1593c8f9a621fca7eb64f4c34aad"
@@ -1637,8 +1642,8 @@
   },
   {
    "path": "paper/README.md",
-   "bytes": 394,
-   "sha256": "9ebf15df3fb04d357d046638e2cf16d90e2486b9a0c4808e0a1e05e038c3c5d2"
+   "bytes": 598,
+   "sha256": "6a1fb6a7db0f9ea769b1bd0692f6c2aac97f66bd34ce76c59e4911e5f963a90a"
   },
   {
    "path": "paper/figures/Fig1_decision_structure.pdf",
@@ -1679,6 +1684,11 @@
    "path": "paper/figures/Fig4_failure_vs_shortage.png",
    "bytes": 207093,
    "sha256": "d4883f4f0172ee3368bdc5e02d37340286fba3618d07516ddb2414f8716a1a8a"
+  },
+  {
+   "path": "paper/figures/Fig4_pool_size_cost.pdf",
+   "bytes": 30362,
+   "sha256": "57544ce12866115ab504eb22f131865b0fb85d0de99a4af1268ed48609f974d4"
   },
   {
    "path": "paper/figures/figure_bindings.json",
@@ -2341,5 +2351,5 @@
    "sha256": "6cf2f007ab3ccdf2126c6df3f5677734ddf3013a8e41566e72b8a511e83cdcf3"
   }
  ],
- "n_files": 468
+ "n_files": 470
 }

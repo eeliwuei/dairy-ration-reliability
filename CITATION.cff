@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or these tables, please cite the article below."
-title: "Candidate availability and uncertainty-aware selection shape the reliability of dairy rations under variable feed composition — code and aggregate results"
+title: "What low simulated failure rates of dairy rations depend on: candidate pools, dry matter, intake and protein — code and aggregate results"
 type: software
 version: "1.0.0"
 date-released: "2026-10-03"
@@ -15,7 +15,7 @@ authors:
     affiliation: "DeepFarm Inc."
 preferred-citation:
   type: article
-  title: "Candidate availability and uncertainty-aware selection shape the reliability of dairy rations under variable feed composition"
+  title: "What low simulated failure rates of dairy rations depend on: candidate pools, dry matter, intake and protein"
   authors:
     - family-names: "Liu"
       given-names: "Wei"
@@ -24,5 +24,4 @@ preferred-citation:
       given-names: "Seojin"
       affiliation: "DeepFarm Inc."
   year: 2026
-  journal: "Scientific Reports"
-  notes: "submitted"
+  notes: "Manuscript, not yet published"

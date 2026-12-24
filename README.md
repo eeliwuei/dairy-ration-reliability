@@ -1,20 +1,25 @@
-# Candidate availability and uncertainty-aware selection shape the reliability of dairy rations under variable feed composition
+# What low simulated failure rates of dairy rations depend on: candidate pools, dry matter, intake and protein
 
 Code, specifications, aggregate result tables and figure scripts for the article of the same title by
 Wei Liu and Seojin Jang (DeepFarm Inc.).
 
-The study asks which of two levers restores the model-defined reliability of a dairy ration when feed
-composition varies: the set of candidate rations available at the moment of choice, or the information
-observed before choosing. One reference cow, selected NASEM (2021) equations, matched candidate pools and
-20,000 independent test states per training replicate are used throughout; the actual dry matter of each
-ingredient is hidden from every selection rule and enters only the evaluation.
+The study asks what a low simulated failure rate of a dairy ration depends on when feed composition varies.
+For one reference cow and selected NASEM (2021) equations, rules choose a ration from matched candidate pools
+after nutrient observation. The main experiments use 20,000 independent test states per training replicate and
+hide the actual dry matter of each ingredient from every rule. A pre-specified replay uses corn-silage dry
+matter measured on nine farms, and exploratory analyses add feed refusals, metabolisable protein and
+correction of as-fed amounts for dry matter.
+
+An earlier version of the manuscript had the title "Candidate availability and uncertainty-aware selection shape the reliability of dairy rations under variable feed composition"; release v1.0.0 belongs to that version and does
+not contain the replay or the later analyses.
 
 ## What this repository reproduces
 
 | Part | Where | Needs restricted inputs? |
 |---|---|---|
 | Every reported confidence bound and target decision, rebuilt from the stored counts | `extensions/analysis/recompute_bounds_from_aggregates.py` | no |
-| The four main-text figures, drawn from the aggregate tables | `extensions/figures/make_main_figures.py` | no |
+| Main-text Figs. 1–3 and the supplementary figure of failure against shortage (`Fig4_failure_vs_shortage`), drawn from the aggregate tables | `extensions/figures/make_main_figures.py` | no |
+| Main-text Fig. 4 (pool size and feed cost), drawn from Table S42.1 | `extensions/figures/make_pool_size_cost_figure.py` | no |
 | Exact-tail and algebra checks on the research-extension tables | `extensions/analysis/check_exact_and_algebra.py` | no |
 | Formulation and evaluation engine (data model, uncertainty factory, optimisation, evaluator, run records) with unit, numerical and integration tests and a synthetic demo | `src/ration_reliability/`, `tests/`, `scripts/run_synthetic_demo.py` | no |
 | Specification of the reference problem, constraint table and uncertainty layers | `configs/`, `docs/` | values withheld (see *Data policy*) |
@@ -43,7 +48,7 @@ data/synthetic_test_only/    invented data for the software demo
 docs/                        reference problem, uncertainty layers, decision timing and units, engine API
 extensions/                  analysis, figures, readback and saved-state scripts of the later protocols
    later_analyses/           replay with measured dry matter and exploratory analyses (plans and scripts)
-paper/figures/               the main-text figures as submitted
+paper/figures/               the main-text figures and one supplementary figure
 PUBLIC_TREE_MANIFEST.json    sha256 of every file of this tree
 ```
 
@@ -66,7 +71,8 @@ python -m pytest -q tests
 The first command rebuilds all one-sided Clopper–Pearson upper bounds (per-claim error 0.05/10,000), the
 all-ration failure floors of the frozen pools, and the four-tail paired intervals (per-tail error
 0.05/40,000) from the counts in the tables, compares them with the stored values and prints the headline
-ranges quoted in the article. The second redraws Figs. 1–4 and writes `figure_bindings.json` with every
+ranges quoted in the article. The second redraws Figs. 1–3 and the supplementary
+figure of failure against shortage, and writes `figure_bindings.json` with every
 plotted value.
 
 ## Data policy
@@ -92,8 +98,8 @@ from the corresponding author.
 
 ## Citation
 
-See `CITATION.cff`: cite the article (submitted to *Scientific Reports*); to refer to the code and tables
-themselves, cite release v1.0.0 of this repository.
+See `CITATION.cff`: cite the article (manuscript, not yet published); to refer to the code and tables
+themselves, cite this repository with the commit or release used.
 
 ## Licence
 
