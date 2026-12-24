@@ -1117,8 +1117,8 @@
   },
   {
    "path": "extensions/later_analyses/README.md",
-   "bytes": 2197,
-   "sha256": "333ecf71e724ff6715db666ac465515d59fb6def61f130bcb00e688bac27505b"
+   "bytes": 2621,
+   "sha256": "f308803f5586c8bb774bd15dc0b48af644ad239c70965382c5f517f621735ca4"
   },
   {
    "path": "extensions/later_analyses/external_replay_20261220/FREEZE_RECORD.json",
@@ -1166,9 +1166,19 @@
    "sha256": "9e80a6164471446a023fafd4d773c5bcb21b97d7fe03b7e11e75a7fb7e5e49c9"
   },
   {
+   "path": "extensions/later_analyses/external_replay_20261220/protocol/CHANGELOG_EN.md",
+   "bytes": 18371,
+   "sha256": "ff4ac72b0797f975da443742851e040566264c54e00fba8a20543c7a4f4cdb01"
+  },
+  {
    "path": "extensions/later_analyses/external_replay_20261220/protocol/PROTOCOL_external_replay_v1.0.md",
    "bytes": 44480,
    "sha256": "d823617c8b2950daed23cbfdb33fca07c382ae26a7c244cc0eaf7ae12d6af16b"
+  },
+  {
+   "path": "extensions/later_analyses/external_replay_20261220/protocol/PROTOCOL_external_replay_v1.0_EN.md",
+   "bytes": 53221,
+   "sha256": "9aae9dcd023a26e5db801e02490d872a84c39c7f921315127007b7f91a9f2dc7"
   },
   {
    "path": "extensions/later_analyses/external_replay_20261220/replay_common.py",
@@ -2351,5 +2361,5 @@
    "sha256": "6cf2f007ab3ccdf2126c6df3f5677734ddf3013a8e41566e72b8a511e83cdcf3"
   }
  ],
- "n_files": 470
+ "n_files": 472
 }
